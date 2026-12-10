@@ -1,3 +1,45 @@
+# Brazilian Educational Indicators
+
+## Project overview
+
+Educational performance, access, infrastructure and socioeconomic context.
+
+## Research or development question
+
+Where are educational disparities concentrated and how have they evolved?
+
+## Objectives and proposed methodology
+
+Harmonize INEP school census, SAEB/IDEB and IBGE indicators; evaluate coverage, definitions and geographic comparability.
+
+## Data and evidence
+
+Source versions, access conditions, variable definitions and provenance must be recorded before analytical claims are made.
+
+## Repository structure
+
+The local laboratory baseline reserves `data/`, `src/`, `notebooks/`, `scripts/`, `tests/`, `docs/` and `reports/`. Existing project-specific directories may coexist. Empty directories may not appear in Git.
+
+## Reproducibility and limitations
+
+Execution instructions, dependencies, data availability and validation results require confirmation against the selected code revision. No new results or verified execution are claimed by this documentation update.
+
+## Project status
+
+Documented project scope — implementation and reproducibility not independently verified in this editorial pass.
+
+## Licensing
+
+Consult the applicable repository license and third-party data terms; this README grants no additional rights.
+
+Historical documentation contained unresolved merge markers. The scope above reconciles the research intent only; implementation details and historical numerical claims remain unverified.
+
+---
+
+## Historical project documentation
+
+The following material reproduces the previously published README in its original language. It records historical project descriptions, methods, reported results and execution instructions, not a new validation. Where it conflicts with the current overview, the discrepancy remains open for project-level review. Historical claims, links, commands and dependencies have not been independently verified.
+
 # 📊 Projeto Educational Indicators BR
 
 Este projeto tem como objetivo **integrar e analisar indicadores educacionais brasileiros com dados socioeconômicos**, transformando números em insights sobre desempenho escolar, desigualdades e o sistema educacional brasileiro.
@@ -138,4 +180,3 @@ jupyter notebook notebooks/
 ---
 
 **Resumo:** Este projeto organiza e analisa milhões de dados sobre escolas e estudantes no Brasil, revelando padrões de aprendizado, desigualdades e impacto de políticas educacionais, transformando dados brutos em insights acionáveis.
-
