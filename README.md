@@ -1,182 +1,51 @@
 # Brazilian Educational Indicators
 
-## Project overview
+**Indicadores educacionais brasileiros**
 
-Educational performance, access, infrastructure and socioeconomic context.
+Roberto Cunha · Data Science & Applied Research
 
-## Research or development question
+[English](#english) · [Português](#português) · [Portfolio / Portfólio](https://github.com/rhccarmo21)
+
+---
+
+## English
+
+> **Project status:** Documented scope · implementation and reproduction pending verification.
+
+### Research or development question
 
 Where are educational disparities concentrated and how have they evolved?
 
-## Objectives and proposed methodology
+### Proposed analytical approach
 
 Harmonize INEP school census, SAEB/IDEB and IBGE indicators; evaluate coverage, definitions and geographic comparability.
 
-## Data and evidence
+### Evidence and reproducibility
 
-Source versions, access conditions, variable definitions and provenance must be recorded before analytical claims are made.
+Before reporting findings, document the exact data sources, versions, definitions, access conditions and transformations. Confirm the actual repository contents, dependencies and execution commands against the selected revision; record validation results and limitations. This README does not certify implementation, execution or scientific results.
 
-## Repository structure
+### Authorship and reuse
 
-The local laboratory baseline reserves `data/`, `src/`, `notebooks/`, `scripts/`, `tests/`, `docs/` and `reports/`. Existing project-specific directories may coexist. Empty directories may not appear in Git.
-
-## Reproducibility and limitations
-
-Execution instructions, dependencies, data availability and validation results require confirmation against the selected code revision. No new results or verified execution are claimed by this documentation update.
-
-## Project status
-
-Documented project scope — implementation and reproducibility not independently verified in this editorial pass.
-
-## Licensing
-
-Consult the applicable repository license and third-party data terms; this README grants no additional rights.
-
-Historical documentation contained unresolved merge markers. The scope above reconciles the research intent only; implementation details and historical numerical claims remain unverified.
+Documentation refined with AI assistance for Roberto Cunha's portfolio. Consult the applicable repository license and third-party terms; this document grants no additional rights. Earlier documentation is preserved in the Git history. Historical claims and commands have not been independently verified.
 
 ---
 
-## Historical project documentation
+## Português
 
-The following material reproduces the previously published README in its original language. It records historical project descriptions, methods, reported results and execution instructions, not a new validation. Where it conflicts with the current overview, the discrepancy remains open for project-level review. Historical claims, links, commands and dependencies have not been independently verified.
+> **Situação do projeto:** Escopo documentado · implementação e reprodução pendentes de verificação.
 
-# 📊 Projeto Educational Indicators BR
+### Pergunta de pesquisa ou desenvolvimento
 
-Este projeto tem como objetivo **integrar e analisar indicadores educacionais brasileiros com dados socioeconômicos**, transformando números em insights sobre desempenho escolar, desigualdades e o sistema educacional brasileiro.
+Onde se concentram as disparidades educacionais e como evoluíram?
 
-🔗 [Acesse os microdados do INEP](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados)
+### Abordagem analítica proposta
 
----
+Harmonizar Censo Escolar, SAEB/IDEB e indicadores do IBGE; avaliar cobertura, definições e comparabilidade territorial.
 
-## 🎯 Objetivos
+### Evidências e reprodutibilidade
 
-### Para leigos
-- Identificar quem está dentro e quem está fora da escola.
-- Entender se os alunos estão aprendendo o que deveriam.
-- Comparar escolas públicas e privadas.
-- Mapear desigualdades regionais.
-- Observar trajetórias do ensino básico ao superior.
+Antes de apresentar resultados, documentar as fontes exatas, versões, definições, condições de acesso e transformações dos dados. Confirmar o conteúdo efetivo do repositório, as dependências e os comandos de execução na revisão selecionada; registrar resultados de validação e limitações. Este README não certifica implementação, execução ou resultados científicos.
 
-### Para técnicos
-- Criar pipelines de dados robustos para microdados massivos.
-- Integrar múltiplas bases: Censo Escolar, Enem, Enade, Encceja e Censo Superior.
-- Desenvolver análises exploratórias, visualizações e dashboards.
-- Gerar comparações longitudinais (pré-teste com base 2022) e regionais.
+### Autoria e reutilização
 
----
-
-## 📂 Estrutura de Diretórios
-
-```bash
-educational-indicators-br/
-├── data/
-│   ├── raw/             # Microdados originais do INEP e dados socioeconômicos
-│   ├── interim/         # Dados processados parcialmente
-│   └── processed/       # Bases finais prontas para análise
-│
-├── notebooks/           # Notebooks de análise exploratória e modelagem
-│
-├── src/                 # Scripts de ETL e análise
-│   ├── download_data.py  # Script para baixar microdados
-│   ├── preprocess.py     # Limpeza e padronização
-│   └── analysis.py       # Funções de análise
-│
-├── reports/             # Relatórios e visualizações
-│   └── figures/          # Gráficos e imagens
-│
-├── README.md            # Documentação do projeto
-└── LICENSE              # Licença do projeto
-```
-
----
-
-## 📦 Microdados Utilizados
-
-**Pré-teste (base 2022):**
-- **Censo da Educação Superior**
-- **Censo Escolar**
-- **Enade**
-- **Enem**
-- **Encceja**
-
-**Dados socioeconômicos confiáveis para séries históricas:**
-- **Renda per capita municipal (IBGE)** — série longa e organizada: [IBGE - Estatísticas](https://www.ibge.gov.br/estatisticas/downloads-estatisticas.html)
-- **IDH Municipal (PNUD/Atlas Brasil)** — série consolidada e confiável: [Atlas do Desenvolvimento Humano](http://www.atlasbrasil.org.br/acervo/biblioteca)
-
-*(Em versões futuras, poderão ser incorporados dados do SAEB, ANA, Talis e outros indicadores socioeconômicos.)*
-
----
-
-## ❓ Questões que Podem Ser Respondidas
-
-- Como evoluiu a matrícula no ensino básico e superior?
-- Quais padrões regionais de desempenho no Enem, Enade e Encceja?
-- Existe relação entre infraestrutura escolar e desempenho dos alunos?
-- Como o acesso ao ensino superior varia por região, rede e curso?
-- Quais desigualdades aparecem nos indicadores educacionais por território?
-
----
-
-## 🗓️ Cronograma
-
-- **Fase 1:** Coleta de microdados (INEP)
-- **Fase 2:** Limpeza e padronização
-- **Fase 3:** Análises exploratórias (EDA)
-- **Fase 4:** Construção de indicadores e visualizações
-- **Fase 5:** Modelagem estatística e preditiva
-- **Fase 6:** Relatórios e documentação
-
----
-
-## ▶️ Como Executar o Projeto
-
-1. **Clonar o repositório**
-```bash
-git clone https://github.com/rhccarmo21/educational-indicators-br.git
-cd educational-indicators-br
-```
-
-2. **Criar e ativar ambiente virtual**
-```bash
-python3 -m venv venv
-source venv/bin/activate   # Linux/Mac
-venv\Scripts\activate      # Windows
-```
-
-3. **Instalar dependências**
-```bash
-pip install -r requirements.txt
-```
-
-4. **Baixar microdados do INEP e dados socioeconômicos**
-- Salve os arquivos ZIP na pasta `data/raw/`.
-
-5. **Executar pré-processamento**
-```bash
-python src/preprocess.py
-```
-
-6. **Abrir notebooks para análise**
-```bash
-jupyter notebook notebooks/
-```
-
----
-
-## 📌 Observações
-
-- Projeto modular: futuras versões poderão incorporar séries históricas e indicadores socioeconômicos adicionais.
-- LGPD: variáveis sensíveis estão protegidas, garantindo privacidade dos alunos.
-- Reprodutibilidade: toda análise é documentada e versionada.
-
----
-
-## 📬 Contato
-
-👤 Desenvolvido por **Roberto Cunha**  
-🔗 [GitHub](https://github.com/rhccarmo21)  
-✉️ rhccarmo@gmail.com
-
----
-
-**Resumo:** Este projeto organiza e analisa milhões de dados sobre escolas e estudantes no Brasil, revelando padrões de aprendizado, desigualdades e impacto de políticas educacionais, transformando dados brutos em insights acionáveis.
+Documentação aperfeiçoada com assistência de IA para o portfólio de Roberto Cunha. Consultar a licença aplicável ao repositório e os termos de terceiros; este documento não concede direitos adicionais. A documentação anterior permanece no histórico do Git. Alegações e comandos históricos não foram verificados de forma independente.
